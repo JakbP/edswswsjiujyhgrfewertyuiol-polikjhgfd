@@ -1,0 +1,34 @@
+# Cooldowns in seconds
+cooldowns:
+  dash: 8
+  grapple: 12
+  wall: 20
+  frost: 25
+  pulse: 18
+  vanish: 40
+  strength: 60
+  inferno: 60
+  gravity: 30
+  mirror: 30
+  thief: 60
+  time: 45
+  storm: 30
+  speed: 30
+  blood: 35
+  tide: 25
+  nature: 30
+  echo: 35
+  titan: 45
+  hunter: 30
+secondary-cooldown: 30
+special-cooldown: 60
+# Minutes before the same killer can take from the same victim again
+steal-cooldown-minutes: 10
+# Minutes to survive to reach each level
+ritual-minutes:
+  2: 3
+  3: 5
+  4: 20
+
+# How much harder TNT minecarts hit players (1.0 = normal)
+cart-damage: 1.6
